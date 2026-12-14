@@ -1,0 +1,4 @@
+"use client";
+import {Canvas} from "@react-three/fiber";import {Stars,Float,OrbitControls} from "@react-three/drei";import {Suspense} from "react";
+function Planet(){return <Float speed={1} rotationIntensity={.2} floatIntensity={.5}><mesh><sphereGeometry args={[1.45,48,48]}/><meshStandardMaterial color="#1d5a91" roughness={.65} metalness={.25}/></mesh><mesh rotation={[1.1,.2,.3]}><torusGeometry args={[1.95,.045,12,100]}/><meshStandardMaterial color="#8be9fd" emissive="#247da9" emissiveIntensity={1.2}/></mesh></Float>}
+export function SpaceScene(){return <div className="absolute inset-0 -z-0 opacity-90"><Canvas camera={{position:[0,0,5.7],fov:45}} dpr={[1,1.4]}><ambientLight intensity={.65}/><pointLight position={[3,3,4]} intensity={28} color="#64b5ff"/><Suspense fallback={null}><Stars radius={80} depth={50} count={1400} factor={3}/><Planet/></Suspense><OrbitControls enableZoom={false} enablePan={false} autoRotate autoRotateSpeed={.2}/></Canvas></div>}

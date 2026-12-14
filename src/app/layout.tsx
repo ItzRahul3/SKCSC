@@ -1,0 +1,3 @@
+import type {Metadata} from "next";import "./globals.css";import {Header} from "@/components/header";import {Footer} from "@/components/footer";
+export const metadata:Metadata={title:{default:"SKCSC — Explore. Experiment. Innovate.",template:"%s | SKCSC"},description:"Shahid Kamaruzzaman College Science Club — Explore. Experiment. Innovate.",metadataBase:new URL(process.env.NEXT_PUBLIC_SITE_URL||"https://example.com"),openGraph:{title:"SKCSC — Science Club",description:"Explore. Experiment. Innovate.",type:"website"},icons:{icon:"/sksc-logo.webp"}};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body><Header/>{children}<Footer/></body></html>}

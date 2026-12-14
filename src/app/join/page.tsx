@@ -1,0 +1,2 @@
+import {MembershipForm} from "@/components/membership-form";import {SectionTitle} from "@/components/section-title";
+export default function Join(){return <main className="container min-h-screen pt-36 pb-24"><SectionTitle eyebrow="Become a member" title="Bring your curiosity to the club." description="Submit an application to join the SKCSC community. The authorized team can review it after the database is configured."/><MembershipForm/></main>}
